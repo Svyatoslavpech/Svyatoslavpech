@@ -68,10 +68,10 @@ Authored methodology for evaluating Store-Level AI agents in production.
 
 📌 Boise, Idaho, USA
 🎤 Idaho CTE AI Panel Speaker — July 2026
-🔗 [LinkedIn](https://linkedin.com/in/svyatsolution)
+🔗 [LinkedIn](https://linkedin.com/in/slav-pechenevskyi)
 
 ---
 
-🌐 [svyatsolutions.com](https://svyatsolutions.com)
+<!-- 🌐 [svyatsolutions.com](https://svyatsolutions.com) -->
 
 *Open to AI QA Engineer, LLM Evaluation Specialist, AI Implementation Consultant, AI Product QA, AI Operations, and Technical Product Owner (AI) roles — remote-first, Boise, Idaho.*
