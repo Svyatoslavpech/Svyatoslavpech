@@ -61,7 +61,7 @@ Authored methodology for evaluating Store-Level AI agents in production.
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-svyatsolution-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/svyatsolution)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-svyatsolution-0077B5?style=flat&logo=linkedin)](linkedin.com/in/slav-pechenevskyi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-svyatsolutions.com-1F3864?style=flat&logo=google-chrome)](https://svyatsolutions.com)
 [![Email](https://img.shields.io/badge/Email-svyatoslavpech@gmail.com-D14836?style=flat&logo=gmail)](mailto:svyatoslavpech@gmail.com)
 
