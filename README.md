@@ -9,7 +9,7 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 ## 🎯 What I Do
 
 - **LLM Evaluation & Validation** — behavioral testing, output quality scoring, safety, and bias assessment for large language models
-- **AI Implementation Consulting** — requirements to deployment pipelines for enterprise AI systems (IBM Watsonx, LangChain, RAG architectures)
+- **AI Implementation Consulting** — requirements to deployment pipelines for enterprise AI systems (IBM watsonx, LangChain, RAG architectures)
 - **AI Safety Architecture** — 4-layer safety design: input validation → RAG constraints → output filters → MLflow audit logging
 - **GRADE Framework** — 11 failure patterns for store-level AI agents, 56 benchmark files, systematic evaluation methodology for AI agent reliability
 
@@ -19,7 +19,7 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 
 | Project                                                                      | Description                                                           | Stack                                          |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|------------------------------|
-| [Healthcare AI Agent](https://github.com/Svyatoslavpech/healthcare-ai-agent)                   | HIPAA-compliant agent · 4-layer safety · zero critical findings in simulated audit | IBM Watsonx · RAG · MLflow |
+| [Healthcare AI Agent](https://github.com/Svyatoslavpech/healthcare-ai-agent)                   | HIPAA-compliant agent · 4-layer safety · zero critical findings in simulated audit | IBM watsonx · RAG · MLflow |
 | [Retail AI Intelligence](https://github.com/Svyatoslavpech/retail-ai-store-level-intelligence) | GRADE Framework · 11 failure patterns · evaluation methodology & benchmark suite                    | LangChain · Python · RAG   |
 | [Weather App QA](https://github.com/Svyatoslavpech/weather-app)                                | 6 automated tests · input validation, encoding, DOM rendering                    | Mocha · Chai · JavaScript   |
 
@@ -41,7 +41,7 @@ Authored methodology for evaluating Store-Level AI agents in production.
 
 ## 🛠️ Tech Stack
 
-**AI/LLM Evaluation:** IBM Watsonx · LangChain · MLflow · RAG 
+**AI/LLM Evaluation:** IBM watsonx · LangChain · MLflow · RAG 
 
 **Development:** Python · JavaScript · Mocha/Chai · Playwright
 
@@ -51,7 +51,7 @@ Authored methodology for evaluating Store-Level AI agents in production.
 
 ## 📜 Certifications
 
-- IBM AI Certificate 2025 (Watsonx · Enterprise Design Thinking · Granite)
+- IBM AI Certificate 2025 (watsonx · Enterprise Design Thinking · Granite)
 - Google Foundations of Data Science 2025 (Coursera)
 - Generation USA AI Training 2025
 - Full Stack Web Dev — Wilmington University, Dean's List
