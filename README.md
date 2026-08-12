@@ -52,7 +52,7 @@ Authored methodology for evaluating Store-Level AI agents in production.
 ## 📜 Certifications
 
 - IBM AI Certificate 2025 (Watsonx · Enterprise Design Thinking · Granite)
-- Google Data Analytics 2025 — 99.50%
+- Google Foundations of Data Science 2025 (Coursera)
 - Generation USA AI Training 2025
 - Full Stack Web Dev — Wilmington University, Dean's List
 - 25+ total credentials
