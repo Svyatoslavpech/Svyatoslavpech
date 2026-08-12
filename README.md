@@ -19,8 +19,8 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 
 | Project                                                                      | Description                                                           | Stack                                          |
 |------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|------------------------------|
-| [Healthcare AI Agent](https://github.com/Svyatoslavpech/healthcare-ai-agent)                   | HIPAA-compliant agent · 4-layer safety · zero critical audit findings | IBM Watsonx · RAG · MLflow |
-| [Retail AI Intelligence](https://github.com/Svyatoslavpech/retail-ai-store-level-intelligence) | 5-agent system · GRADE Framework · $31B market gap                    | LangChain · Python · RAG   |
+| [Healthcare AI Agent](https://github.com/Svyatoslavpech/healthcare-ai-agent)                   | HIPAA-compliant agent · 4-layer safety · zero critical findings in simulated audit | IBM Watsonx · RAG · MLflow |
+| [Retail AI Intelligence](https://github.com/Svyatoslavpech/retail-ai-store-level-intelligence) | GRADE Framework · 11 failure patterns · evaluation methodology & benchmark suite                    | LangChain · Python · RAG   |
 | [Weather App QA](https://github.com/Svyatoslavpech/weather-app)                                | 6 automated tests · input validation, encoding, DOM rendering                    | Mocha · Chai · JavaScript   |
 
 ---
@@ -29,14 +29,14 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 
 Authored methodology for evaluating Store-Level AI agents in production.
 
-**10 failure patterns · 56 benchmark files · 15-20 scenarios per pattern**
+**11 failure patterns · 56 benchmark files · 15-20 scenarios per pattern**
 
 | Severity    |                                            Patterns                                             |
 |-------------|-------------------------------------------------------------------------------------------------|
 | 🔴 Critical | P1 Granularity Boundary · P3 Asymmetric Error Tolerance · P10 Sycophancy                        |
 | 🟡 High     | P2 Prompt Quality Variance · P6 State Drift · P9 Context Contamination                          |
 | 🟢 Moderate | P4 Role Inversion · P5 Adaptive Failure · P7 Reasoning Degradation · P8 Instruction Sensitivity |
-
+|🔵 Extended  | P11 Intent-to-Prompt Gap                                                                        |
 ---
 
 ## 🛠️ Tech Stack
