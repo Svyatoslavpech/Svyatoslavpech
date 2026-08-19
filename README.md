@@ -11,8 +11,7 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 - **LLM Evaluation & Validation** — behavioral testing, output quality scoring, safety, and bias assessment for large language models
 - **AI Implementation Consulting** — requirements to deployment pipelines for enterprise AI systems (IBM watsonx, LangChain, RAG architectures)
 - **AI Safety Architecture** — 4-layer safety design: input validation → RAG constraints → output filters → MLflow audit logging
-- **GRADE Framework** — 11 failure patterns for store-level AI agents, 56 benchmark files, systematic evaluation methodology for AI agent reliability
-
+- **GRADE Framework** — 11 failure patterns for store-level AI agents, benchmark suite per pattern, systematic evaluation methodology for AI agent reliability
 ---
 
 ## 🏗️ Featured Projects
@@ -29,7 +28,7 @@ I build quality assurance systems for Generative AI — from evaluation framewor
 
 Authored methodology for evaluating Store-Level AI agents in production.
 
-**11 failure patterns · 56 benchmark files · 15-20 scenarios per pattern**
+**11 failure patterns · benchmark suite per pattern · systematic evaluation methodology**
 
 | Severity    |                                            Patterns                                             |
 |-------------|-------------------------------------------------------------------------------------------------|
