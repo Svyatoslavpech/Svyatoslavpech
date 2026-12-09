@@ -28,7 +28,7 @@ I build quality and evaluation systems for Generative AI — from LLM evaluation
 
 ## 🧠 GRADE Framework
 
-Authored conceptual methodology for evaluating store-level AI agents.
+Authored a conceptual methodology for evaluating store-level AI agents.
 
 **11 failure patterns · evaluation sequences · scoring rubrics**
 
@@ -72,7 +72,7 @@ Authored conceptual methodology for evaluating store-level AI agents.
 ## 📍 About Me
 
 📌 Boise, Idaho, USA <br>
-🎤 Idaho CTE AI Panel Speaker — July 2026 <br>
+🎤 Healthcare panelist — Idaho AI Futuring Panel (Idaho CTE & MBA Research), July 2026<br>
 🔗 [LinkedIn](https://linkedin.com/in/slav-pechenevskyi) <br>
 
 ---
