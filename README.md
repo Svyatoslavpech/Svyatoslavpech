@@ -71,9 +71,9 @@ Authored conceptual methodology for evaluating store-level AI agents.
 
 ## 📍 About Me
 
-📌 Boise, Idaho, USA
-🎤 Idaho CTE AI Panel Speaker — July 2026
-🔗 [LinkedIn](https://linkedin.com/in/slav-pechenevskyi)
+📌 Boise, Idaho, USA <br>
+🎤 Idaho CTE AI Panel Speaker — July 2026 <br>
+🔗 [LinkedIn](https://linkedin.com/in/slav-pechenevskyi) <br>
 
 ---
 
